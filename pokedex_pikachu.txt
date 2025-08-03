@@ -1,0 +1,7 @@
+Nombre: Pikachu
+Altura: 4
+Peso: 60
+Tipos: electric
+Habilidades: static, lightning-rod
+Movimientos: mega-punch, pay-day, thunder-punch, slam, double-kick
+Imagen guardada en: pokedex_pikachu.png

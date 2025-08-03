@@ -1,0 +1,7 @@
+Nombre: Charmander
+Altura: 6
+Peso: 85
+Tipos: fire
+Habilidades: blaze, solar-power
+Movimientos: mega-punch, fire-punch, thunder-punch, scratch, swords-dance
+Imagen guardada en: pokedex_charmander.png

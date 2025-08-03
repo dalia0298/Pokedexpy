@@ -1,0 +1,7 @@
+Nombre: Gengar
+Altura: 15
+Peso: 405
+Tipos: ghost, poison
+Habilidades: cursed-body
+Movimientos: mega-punch, fire-punch, ice-punch, thunder-punch, mega-kick
+Imagen guardada en: pokedex_gengar.png
